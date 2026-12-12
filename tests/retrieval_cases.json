@@ -1,0 +1,346 @@
+{
+  "text": [
+    {
+      "id": "dholavira-layout",
+      "question": "How was Dholavira divided?",
+      "page": 258,
+      "anchors": [
+        "citadel",
+        "middle town",
+        "lower town"
+      ]
+    },
+    {
+      "id": "map-caption",
+      "question": "Find Map 4.1 showing where the major Harappan settlements were located.",
+      "page": 243,
+      "anchors": [
+        "distribution of major harappan sites"
+      ]
+    },
+    {
+      "id": "urban-drainage",
+      "question": "Where did the drains along the main streets empty?",
+      "page": 260,
+      "anchors": [
+        "main streets",
+        "fields outside the city wall"
+      ]
+    },
+    {
+      "id": "bath-dimensions",
+      "question": "What were the dimensions of the Great Bath at Mohenjodaro?",
+      "page": 262,
+      "anchors": [
+        "14.5",
+        "7 m"
+      ]
+    },
+    {
+      "id": "bath-drain",
+      "question": "How was water discharged from the Great Bath?",
+      "page": 262,
+      "anchors": [
+        "outlet",
+        "corbelled brick drain"
+      ]
+    },
+    {
+      "id": "granary-doubt",
+      "question": "Why do scholars question whether the great granary at Mohenjodaro was used for grain storage?",
+      "page": 263,
+      "anchors": [
+        "charred grain",
+        "storage containers"
+      ]
+    },
+    {
+      "id": "kalibangan-burials",
+      "question": "Where was the burial ground in relation to Kalibangan’s citadel?",
+      "page": 267,
+      "anchors": [
+        "burial ground",
+        "200 m",
+        "citadel"
+      ]
+    },
+    {
+      "id": "lothal-dock",
+      "question": "Where in Lothal was the structure identified as a dockyard?",
+      "page": 270,
+      "anchors": [
+        "dockyard",
+        "eastern edge"
+      ]
+    },
+    {
+      "id": "seal-material",
+      "question": "What material were most Harappan seals made from?",
+      "page": 282,
+      "anchors": [
+        "most of the seals",
+        "steatite"
+      ]
+    },
+    {
+      "id": "bead-factories",
+      "question": "At which two places were ancient bead-making workshops found?",
+      "page": 286,
+      "anchors": [
+        "factories",
+        "chanhudaro",
+        "lothal"
+      ]
+    },
+    {
+      "id": "cotton-mirror",
+      "question": "What was wrapped around the handle of a copper mirror found in a burial at Harappa?",
+      "page": 287,
+      "anchors": [
+        "cotton threads",
+        "copper mirror"
+      ]
+    },
+    {
+      "id": "trade-meluhha",
+      "question": "What area might Meluhha have referred to?",
+      "page": 293,
+      "anchors": [
+        "meluhha",
+        "indus valley"
+      ]
+    },
+    {
+      "id": "shortughai-rivers",
+      "question": "Near the confluence of which two rivers was Shortughai located?",
+      "page": 295,
+      "anchors": [
+        "shortughai",
+        "oxus",
+        "kokcha"
+      ]
+    },
+    {
+      "id": "bathing-ritual",
+      "question": "What ritual use does the book suggest for Mohenjodaro’s Great Bath?",
+      "page": 304,
+      "anchors": [
+        "great bath",
+        "ceremonial bathing"
+      ]
+    },
+    {
+      "id": "mohenjodaro-decline",
+      "question": "By approximately what date had decline set in at Mohenjodaro?",
+      "page": 314,
+      "anchors": [
+        "decline had set in",
+        "2200 bce"
+      ]
+    },
+    {
+      "id": "radiocarbon-error",
+      "question": "Why might radiocarbon dates for an archaeological sample be wrong?",
+      "page": 96,
+      "anchors": [
+        "sample",
+        "contaminated",
+        "procedural error"
+      ]
+    },
+    {
+      "id": "bhimbetka-rock-art",
+      "question": "What dominates the Mesolithic paintings at Bhimbetka?",
+      "page": 179,
+      "anchors": [
+        "animals dominate",
+        "bhimbetka"
+      ]
+    },
+    {
+      "id": "kashmir-sites",
+      "question": "Name the Neolithic sites in the Kashmir valley between Baramulla and Anantnag.",
+      "page": 207,
+      "anchors": [
+        "burzahom",
+        "gufkral",
+        "anantnag"
+      ]
+    },
+    {
+      "id": "purusha-social-groups",
+      "question": "Which social groups does the Purusha Sukta refer to?",
+      "page": 346,
+      "anchors": [
+        "purusha-sukta",
+        "rajanya",
+        "vaishya",
+        "shudra"
+      ]
+    },
+    {
+      "id": "great-states",
+      "question": "What were the two forms of government among the mahajanapadas?",
+      "page": 437,
+      "anchors": [
+        "monarchies",
+        "ganas",
+        "sanghas"
+      ]
+    },
+    {
+      "id": "rummindei-birthplace",
+      "question": "What does the Rummindei inscription say about the Buddha’s birthplace?",
+      "page": 564,
+      "anchors": [
+        "rummindei",
+        "born here",
+        "lummini"
+      ]
+    },
+    {
+      "id": "gandhara-art",
+      "question": "Why do some historians call the Gandhara school Bactro-Gandhara?",
+      "page": 743,
+      "anchors": [
+        "gandhara",
+        "bactro-gandhara"
+      ]
+    },
+    {
+      "id": "samudragupta-pillar",
+      "question": "What inscription is the most important epigraph of Samudragupta’s reign?",
+      "page": 767,
+      "anchors": [
+        "samudragupta",
+        "prashasti",
+        "allahabad pillar"
+      ]
+    },
+    {
+      "id": "uttaramerur-official",
+      "question": "Who from the king’s side attended the assembly resolutions mentioned in the Uttaramerur inscriptions?",
+      "page": 945,
+      "anchors": [
+        "uttaramerur",
+        "resolution",
+        "official"
+      ]
+    },
+    {
+      "id": "born-rephrased",
+      "question": "where was the buddha born according to the rummindei inscription?",
+      "page": 564,
+      "anchors": [
+        "born here",
+        "lummini"
+      ]
+    },
+    {
+      "id": "bath-rephrased",
+      "question": "how wide and deep was the great bath?",
+      "page": 262,
+      "anchors": [
+        "14.5",
+        "2.4"
+      ]
+    },
+    {
+      "id": "drain-rephrased",
+      "question": "how were streets drained in harappa?",
+      "page": 260,
+      "anchors": [
+        "fields outside the city wall"
+      ]
+    },
+    {
+      "id": "dock-shape",
+      "question": "what shape was lothal’s dockyard?",
+      "page": 270,
+      "anchors": [
+        "trapezoidal",
+        "dockyard"
+      ]
+    },
+    {
+      "id": "assembly-rephrased",
+      "question": "what can the uttaramerur inscriptions tell us about village assemblies?",
+      "page": 945,
+      "anchors": [
+        "uttaramerur",
+        "resolution"
+      ]
+    },
+    {
+      "id": "gupta-rephrased",
+      "question": "what evidence links samudragupta to the allahabad pillar?",
+      "page": 767,
+      "anchors": [
+        "allahabad pillar",
+        "prashasti"
+      ]
+    }
+  ],
+  "figures": [
+    [
+      "skulls",
+      "Can you pull up the drawing comparing the skulls of three kinds of primates, including Homo erectus?",
+      "V135-1"
+    ],
+    [
+      "ostrich",
+      "Show me the objects carved out of ostrich eggshell.",
+      "V161-1"
+    ],
+    [
+      "kulli",
+      "Find the ceramics from the site of Nindowari.",
+      "V204-1"
+    ],
+    [
+      "ahar",
+      "Where can I see the map of where the Ahar people lived in Rajasthan?",
+      "V217-1"
+    ],
+    [
+      "lions",
+      "Show the picture of the capital with lions from the Ashokan pillar at Sarnath.",
+      "V520-1"
+    ],
+    [
+      "fort",
+      "Can I see the blueprint of the walled settlement described in the Arthashastra?",
+      "V541-1"
+    ],
+    [
+      "tamil",
+      "Where is the map marking both early Vatteluttu and Tamil Brahmi inscriptions?",
+      "V628-1"
+    ],
+    [
+      "sirkap",
+      "Show the drawing of the apsidal temple with the adjacent block at Sirkap.",
+      "V632-1"
+    ],
+    [
+      "monastery",
+      "Can you show the layout of the Takht-i-Bahi monastery?",
+      "V716-1"
+    ],
+    [
+      "pallava",
+      "Show me the copper coin from the Pallavas, not the gold Chola coin.",
+      "V894-1"
+    ],
+    [
+      "kulottunga",
+      "Pull up the gold coin issued under Kulottunga I.",
+      "V894-2"
+    ],
+    [
+      "martanda",
+      "Can I see the photograph of the trefoil arches at the Martanda temple?",
+      "V998-2"
+    ]
+  ]
+}
